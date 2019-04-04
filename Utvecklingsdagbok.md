@@ -1,1 +1,2 @@
-Welcome to the webbutveckling-slutprojekt wiki!
+### 2019-04-04
+Jag har valt idé idag och har valt att skapa sidan jag designade till min pappas företag. Eftersom jag designade den i XD har jag redan de flesta skisserna men jag måste också skapa skisserna för mobile. Har inte hunnit göra så mycket mer.
