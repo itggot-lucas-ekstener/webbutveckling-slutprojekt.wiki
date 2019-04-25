@@ -1,3 +1,6 @@
+### 2019-04-25
+Bytte idé idag igen för att jag inte kände att det skulle bli något bra med min förra idé. Det jag gjorde kändes för mycket som en app och jag tyckte inte att det fanns tillräckligt mycket att göra för att det skulle bli en bra sida. Med den idén jag har nu kommer jag bättre kunna visa det som krävs för högre betyg i kursen. Jag slängde ihop några snabba skisser i XD för sidan och började koda lite sen. Jag försökte börja med stasis men jag fick det inte att fungera så bra och känner att det kommer ta för lång tid att lära sig ordentligt. Utöver det har jag inte hunnit göra så mycket mer.
+
 ### 2019-04-11
 Jag bytte idé idag till något som jag tror kommer bli roligare att skapa och behöver därför göra skisser från scratch så det är det jag har gjort idag. Det tar ganska lång tid när man ska hitta på något nytt och inte har en klar bild över hur det ska se ut. Ska försöka göra klart skisserna över lovet så att jag kan börja koda nästa lektion.
 
