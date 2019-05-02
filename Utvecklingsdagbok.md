@@ -1,3 +1,6 @@
+### 2019-05-02
+Idag har jag börjat jobba på min sida ordentligt och börjat skapa en outline för main-sidan och skapat en header samt påbörjat menyn. Stötte inte på några problem idag men hann inte göra speciellt mycket heller. Jag kom aldrig riktigt igång och tappade koncentrationen hela tiden. Får försöka jobba lite hemma för att komma ikapp.
+
 ### 2019-04-25
 Bytte idé idag igen för att jag inte kände att det skulle bli något bra med min förra idé. Det jag gjorde kändes för mycket som en app och jag tyckte inte att det fanns tillräckligt mycket att göra för att det skulle bli en bra sida. Med den idén jag har nu kommer jag bättre kunna visa det som krävs för högre betyg i kursen. Jag slängde ihop några snabba skisser i XD för sidan och började koda lite sen. Jag försökte börja med stasis men jag fick det inte att fungera så bra och känner att det kommer ta för lång tid att lära sig ordentligt. Utöver det har jag inte hunnit göra så mycket mer.
 
