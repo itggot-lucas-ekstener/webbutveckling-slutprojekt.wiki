@@ -1,3 +1,6 @@
+### 2019-05-09
+Idag har jag fixat menyn med länkar som fungerar. Satte en animation på menyn så att den slidar in uuppifrån när man trycker på menyknappen och slidar upp när man sedan stänger. Ska fixa så att menyn stängs om man trycker utanför den också. Jag gjorde även animation på meny-ikonen så att den jämt skiftar över från en "hamburgare" till ett kryss. Den ar ganska jobbig att fixa och ville inte flytta runt eller skalas så lätt så det tog ett tag innan jag fick den så som jag ville ha den. Stötte inte på några övriga problem idag.
+
 ### 2019-05-02
 Idag har jag börjat jobba på min sida ordentligt och börjat skapa en outline för main-sidan och skapat en header samt påbörjat menyn. Stötte inte på några problem idag men hann inte göra speciellt mycket heller. Jag kom aldrig riktigt igång och tappade koncentrationen hela tiden. Får försöka jobba lite hemma för att komma ikapp.
 
