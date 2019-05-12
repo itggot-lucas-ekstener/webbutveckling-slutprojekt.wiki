@@ -1,3 +1,6 @@
+### 2019-05-12
+Jag sitter helt fast. Jag har velat alldeles för mycket och aldrig riktigt kommit igång. Jag har jättesvårt att göra något som jag inte fått tydliga instruktioner på hur det ska se ut i slutändan. Att bara "bygga något" är alldeles för brett för att jag ska kunna få någon ordentlig idé och därför har jag fått alldeles för lite gjort och kommer inte hinna deadlinen. Jag är inte tillräckligt kreativ för att komma på något bra och när jag väl kommer på något velar jag över det om det är en bra idé egentligen. Känner inte att jag kan visa vad det är jag kan då jag blir begränsad av min dåliga kreativitet. Har iallafall gjort home och andra sidan för mobile men utan ordentligt innehåll. Har påbörjat desktop men fastnade där när jag inte visste över huvud taget hur jag skulle designa sidan. 
+
 ### 2019-05-09
 Idag har jag fixat menyn med länkar som fungerar. Satte en animation på menyn så att den slidar in uuppifrån när man trycker på menyknappen och slidar upp när man sedan stänger. Ska fixa så att menyn stängs om man trycker utanför den också. Jag gjorde även animation på meny-ikonen så att den jämt skiftar över från en "hamburgare" till ett kryss. Den ar ganska jobbig att fixa och ville inte flytta runt eller skalas så lätt så det tog ett tag innan jag fick den så som jag ville ha den. Stötte inte på några övriga problem idag.
 
